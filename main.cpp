@@ -42,6 +42,9 @@ int main() {
     return 0;
 }
 
+// main_menu outputs a menu allowing the user to choose from four options.
+// arguments: none
+// returns: user choice as int
 int main_menu() {
     cout << endl << "*** GOAT MANAGER 3001 ***" << endl;
     cout << "[1] Add a goat" << endl;
@@ -56,8 +59,20 @@ int main_menu() {
         cout << "Invalid choice. Please enter 1, 2, 3, or 4: ";
         cin >> choice;
     }
-    if (choice = 4){
+    if (choice = 1){
+        cout << "You chose to add a goat." << endl;
+        // Code to add goat
+    }
+    if (choice = 2){
+        cout << "You chose to delete a goat." << endl;
+        // Code to delete goat
+    }
+    if (choice = 3){
+        cout << "You chose to list goats." << endl;
+        // Code to list goats
+    }
+    if (choice = 4){ // To exit the program
         cout << "You have exited the program, goodbye!" << endl << endl;
-        return 1;
+        return 1; // Ends program
     }
 }
