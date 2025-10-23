@@ -5,7 +5,7 @@
 #include <iostream>
 using namespace std;
 
-// Task One
+// Task One: Completed
 // Write three more constructors for the Goat class:
 // One that has just the name as an argument;
 // One with name and age; and the last for all parameters.
@@ -16,10 +16,11 @@ private:
     int age;
     string color;
 public: 
-    Goat()                          { name = ""; age = 0; color = ""; }
+    Goat()  { name = ""; age = 0; color = ""; } // Default parameter
     // write three more constructors
-    Goat()  {name = "";}
-    Goat () {}
+    Goat(string n)   {name = n;} // Partial parameter
+    Goat(string n, int a)  {name = n; age = a;} // Partial parameter
+    Goat(string n, int a, string c)  {name = n; age = a; color = c;} // Full parameter
 
     // setters and getters
     void set_name(string n)         { name = n; };

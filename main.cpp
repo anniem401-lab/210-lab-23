@@ -36,18 +36,28 @@ int main() {
     // Write a GM3K1 engine that loops on this menu.
     // Write a main_menu() function that outputs this and then obtains,
     // validates, and returns the user's choice.
-
+    main_menu();
 
 
     return 0;
 }
 
 int main_menu() {
-    cout << "*** GOAT MANAGER 3001 ***" << endl;
+    cout << endl << "*** GOAT MANAGER 3001 ***" << endl;
     cout << "[1] Add a goat" << endl;
     cout << "[2] Delete a goat" << endl;
     cout << "[3] List goats" << endl;
     cout << "[4] Quit" << endl;
-    cout << "Choice --> " << endl;
 
+    int choice;
+    cout << "Choice --> ";
+    cin >> choice;
+    while (choice != 1 && choice != 2 && choice != 3 && choice != 4){
+        cout << "Invalid choice. Please enter 1, 2, 3, or 4: ";
+        cin >> choice;
+    }
+    if (choice = 4){
+        cout << "You have exited the program, goodbye!" << endl << endl;
+        return 1;
+    }
 }
