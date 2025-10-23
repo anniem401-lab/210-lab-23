@@ -14,7 +14,7 @@ int select_goat(list<Goat> trip);
 void delete_goat(list<Goat> &trip);
 void add_goat(list<Goat> &trip, string [], string []);
 void display_trip(list<Goat> trip);
-int main_menu();
+int main_menu(); // Main menu function that loops
 
 int main() {
     srand(time(0)); // For random number generation
@@ -38,6 +38,16 @@ int main() {
     // validates, and returns the user's choice.
 
 
+
     return 0;
 }
 
+int main_menu() {
+    cout << "*** GOAT MANAGER 3001 ***" << endl;
+    cout << "[1] Add a goat" << endl;
+    cout << "[2] Delete a goat" << endl;
+    cout << "[3] List goats" << endl;
+    cout << "[4] Quit" << endl;
+    cout << "Choice --> " << endl;
+
+}
